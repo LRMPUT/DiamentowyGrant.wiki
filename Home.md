@@ -1,8 +1,6 @@
 ![OpenAIL Functional Diagram](https://dl.dropboxusercontent.com/u/2559505/OpenAIL/OpenAIL_Schematics.png)
-TODO:
-* All developments in the latex file
-
-TODO CODE:
+# TODO:
+## TODO CODE:
 * Returning optimized position estimate
 * AEKF
 * Save all experiment data into files
@@ -16,3 +14,6 @@ TODO SCIENCE:
 * Complementary
 * Magnetic in graph, features in magnetic recognition
 * Better WiFi Fingerprint distance function
+
+## TODO OVERALL
+* All developments in the latex file
