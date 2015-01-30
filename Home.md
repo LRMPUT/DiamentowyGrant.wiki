@@ -4,11 +4,11 @@
 * Returning optimized position estimate
 * AEKF
 * Save all experiment data into files
-* Create main managing class
+* Create main managing classhttps://github.com/LRMPUT/DiamentowyGrant/wiki/_new
 * Create CMakeFile.txt for VO module in the NDK
 * Adding g2o in the NDK VO
 
-TODO SCIENCE:
+## TODO SCIENCE:
 * Information matrices in the graph
 * Representing the floor level in the graph (barometer usage)
 * Complementary
