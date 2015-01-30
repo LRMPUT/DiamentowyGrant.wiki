@@ -1,1 +1,1 @@
-![OpenAIL Functional Diagram](https://www.dropbox.com/s/hm2eeka44xdjnm5/OpenAIL_Schematics.pdf?dl=1)
+![OpenAIL Functional Diagram](https://dl.dropboxusercontent.com/u/2559505/OpenAIL/OpenAIL_Schematics.pdf)
