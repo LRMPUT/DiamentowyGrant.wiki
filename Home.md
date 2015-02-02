@@ -11,9 +11,15 @@
 ## TODO SCIENCE:
 * Information matrices in the graph
 * Representing the floor level in the graph (barometer usage)
-* Complementary
+* Complementary filter
 * Magnetic in graph, features in magnetic recognition
 * Better WiFi Fingerprint distance function
+* Android dataset
+* SVO on Android
+* triview + wykresy kierunków
+* VO on smartphone and computer
+* Camera view and orientation estimation
 
 ## TODO OVERALL
 * All developments in the latex file
+* the naming convetion of graphs approach
