@@ -7,6 +7,10 @@
 * Create main managing classhttps://github.com/LRMPUT/DiamentowyGrant/wiki/_new
 * Create CMakeFile.txt for VO module in the NDK
 * Adding g2o in the NDK VO
+* Merge the detection/description and five-point tests into main apk
+* TIMESYNC on WiFi
+* WiFi reconize places from files
+* Merge saving the stream of camera images
 
 ## TODO SCIENCE:
 * Information matrices in the graph
@@ -19,6 +23,8 @@
 * triview + wykresy kierunków
 * VO on smartphone and computer
 * Camera view and orientation estimation
+* The rules-based article
+* Freeze the correction phase of AEKF when huge rotation speed is detected
 
 ## TODO OVERALL
 * All developments in the latex file
