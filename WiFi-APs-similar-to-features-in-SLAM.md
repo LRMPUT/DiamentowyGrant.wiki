@@ -21,16 +21,16 @@ Then using triliteration, we can estimate the AP position:
 
 RESULTS:
 1. The stepometer trajectory (red) on the sequence starting and ending in the same point in PUT building. The black 'X' indicate the 3 chosen poses used to find the initial positon of AP:
-![WIFI1][https://dl.dropboxusercontent.com/u/2559505/OpenAIL/WiFis_APasFeatures/WIFISLAM_1.png]
+![WIFI1](https://dl.dropboxusercontent.com/u/2559505/OpenAIL/WiFis_APasFeatures/WIFISLAM_1.png)
 
 2. The estimated position of AP (blue star):
-![WIFI2][https://dl.dropboxusercontent.com/u/2559505/OpenAIL/WiFis_APasFeatures/WIFISLAM_2.png]
+![WIFI2](https://dl.dropboxusercontent.com/u/2559505/OpenAIL/WiFis_APasFeatures/WIFISLAM_2.png)
 
 3. Optimized graphs with different covariances representing how much we believe WiFi compared to stepometer:
-![WIFI3][https://dl.dropboxusercontent.com/u/2559505/OpenAIL/WiFis_APasFeatures/WIFISLAM_3.png]
-![WIFI4][https://dl.dropboxusercontent.com/u/2559505/OpenAIL/WiFis_APasFeatures/WIFISLAM_4.png]
+![WIFI3](https://dl.dropboxusercontent.com/u/2559505/OpenAIL/WiFis_APasFeatures/WIFISLAM_3.png)
+![WIFI4](https://dl.dropboxusercontent.com/u/2559505/OpenAIL/WiFis_APasFeatures/WIFISLAM_4.png)
 
 4. The believed issues stem from the WiFi measurement inaccuracies. In the figure below, it is obvious where WiFi measurements were observed (green circles). It is evident, that those links strech the trajectory estimate once closer and once further from the APs and therefore destroy the good initial estimate of motion
-![WIFI5][https://dl.dropboxusercontent.com/u/2559505/OpenAIL/WiFis_APasFeatures/WIFISLAM_5.png]
+![WIFI5](https://dl.dropboxusercontent.com/u/2559505/OpenAIL/WiFis_APasFeatures/WIFISLAM_5.png)
 
 The proposed solutions seem to use the better model to convert dBm to meters or at least perform additional calibration steps. As for now, the idea's development is suspended :(
