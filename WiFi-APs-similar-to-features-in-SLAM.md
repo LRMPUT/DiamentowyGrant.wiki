@@ -19,7 +19,7 @@ Then using triliteration, we can estimate the AP position:
 6. Add all WiFi measurements of given network to the graph and initialize WiFi position as previously computed
 
 
-RESULTS:
+### RESULTS
 1. The stepometer trajectory (red) on the sequence starting and ending in the same point in PUT building. The black 'X' indicate the 3 chosen poses used to find the initial positon of AP:
 ![WIFI1](https://dl.dropboxusercontent.com/u/2559505/OpenAIL/WiFis_APasFeatures/WIFISLAM_1.png)
 
