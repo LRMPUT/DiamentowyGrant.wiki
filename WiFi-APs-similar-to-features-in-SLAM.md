@@ -10,9 +10,11 @@ After a part/whole sequence the following steps are performed:
 3. For the set of measurements of the same WiFi network, find two measurements with the greatest angle distance. Then find the third measurement with with the greatest angle distance with respect to the previously two chosen poses.
 
 4. Using 3 poses, transform coordinates systems, and representing the measurement constrains as (http://jwilson.coe.uga.edu/EMAT6680Fa05/Schultz/6690/Barn_GPS/Barn_GPS.html):
+
 ![Triliteration equations 1](http://jwilson.coe.uga.edu/EMAT6680Fa05/Schultz/6690/Barn_GPS/barn_eq1.jpg)
 
 Then using triliteration, we can estimate the AP position:
+
 ![Triliteration equations 1](http://jwilson.coe.uga.edu/EMAT6680Fa05/Schultz/6690/Barn_GPS/barn_eq2.jpg)
 
 5. Transform found initial position of AP from local coordinate system to global coordinate system
