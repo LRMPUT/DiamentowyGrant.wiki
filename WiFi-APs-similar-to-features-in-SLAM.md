@@ -11,6 +11,7 @@ After a part/whole sequence the following steps are performed:
 
 4. Using 3 poses, transform coordinates systems, and representing the measurement constrains as (http://jwilson.coe.uga.edu/EMAT6680Fa05/Schultz/6690/Barn_GPS/Barn_GPS.html):
 ![Triliteration equations 1](http://jwilson.coe.uga.edu/EMAT6680Fa05/Schultz/6690/Barn_GPS/barn_eq1.jpg)
+
 Then using triliteration, we can estimate the AP position:
 ![Triliteration equations 1](http://jwilson.coe.uga.edu/EMAT6680Fa05/Schultz/6690/Barn_GPS/barn_eq2.jpg)
 
