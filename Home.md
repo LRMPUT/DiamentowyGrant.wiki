@@ -29,3 +29,13 @@
 ## TODO OVERALL
 * All developments in the latex file
 * the naming convetion of graphs approach
+
+## TODO IROS OBSERVATIONS
+* Different threshold for WiFi online and WiFi at known place
+* Doubles in WiFi recognition -> find the bug
+* FABMAP
+* VO -> rotation
+* QR
+* Barometer
+* Online visualization
+* Problem of finding the shortest path
